@@ -679,7 +679,7 @@
     try {
       const prompt = buildPrompt(title, character, summary, ageGroup, pageCount, genre, style);
       
-      const response = await fetch('https://gems-proxy.zinkajima.workers.dev', {
+      const response = await fetch('https://storybook.zinkajima.workers.dev', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
